@@ -1,0 +1,7 @@
+# ID counters - do not edit manually
+user=22
+item=10
+rental=1
+payment=1
+operator=4
+agent=3

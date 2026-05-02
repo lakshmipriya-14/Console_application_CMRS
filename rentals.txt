@@ -1,0 +1,1 @@
+# rentalId|custId|itemId|qty|opId|agentId|start|end|days|status|needsOp|needsDel|delivAddr|remarks|payId|extReq|reqEnd|extStatus|custConfirmed|createdAt|updatedAt|auditLog

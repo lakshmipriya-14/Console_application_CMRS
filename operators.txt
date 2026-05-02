@@ -1,0 +1,4 @@
+# opId|linkedUserId|name|spec|dailyRate|available|workStatus|assignedRentalId|assignedRole|createdAt|updatedAt
+1|5|Carlos Mendoza|BULLDOZER|850.0|true|IDLE|-1||15/04/2026 12:53:50|15/04/2026 12:53:50
+2|6|Ramon Villanueva|EXCAVATOR|900.0|true|IDLE|-1||15/04/2026 12:53:50|15/04/2026 12:53:50
+3|7|Eddie Castillo|BACKHOE|800.0|true|IDLE|-1||15/04/2026 12:53:50|15/04/2026 12:53:50

@@ -1,0 +1,11 @@
+# userId|username|password|role|fullName|email|contact|address|active|createdAt|updatedAt
+12|admin|admin123|OWNER|System Owner|owner@buildright.ph|09001234567|Head Office|true|15/04/2026 12:53:50|15/04/2026 12:53:50
+13|manager1|mgr123|MANAGER|Juan Dela Cruz|juan@buildright.ph|09107654321|Branch 1|true|15/04/2026 12:53:50|15/04/2026 12:53:50
+14|cust1|cust123|CUSTOMER|Maria Santos|maria@gmail.com|09221234567|123 Rizal St|true|15/04/2026 12:53:50|15/04/2026 12:53:50
+15|cust2|cust456|CUSTOMER|Pedro Reyes|pedro@gmail.com|09331234567|456 Mabini Ave|true|15/04/2026 12:53:50|15/04/2026 12:53:50
+16|op1|op1pass|OPERATOR|Carlos Mendoza|carlos@buildright.ph|09441234567|Staff Barracks|true|15/04/2026 12:53:50|15/04/2026 12:53:50
+17|op2|op2pass|OPERATOR|Ramon Villanueva|ramon@buildright.ph|09551234567|Staff Barracks|true|15/04/2026 12:53:50|15/04/2026 12:53:50
+18|op3|op3pass|OPERATOR|Eddie Castillo|eddie@buildright.ph|09661234567|Staff Barracks|true|15/04/2026 12:53:50|15/04/2026 12:53:50
+19|drv1|drv1pass|DRIVER|Manny Pacquiao|manny@buildright.ph|09771234567|Driver Quarters|true|15/04/2026 12:53:50|15/04/2026 12:53:50
+20|drv2|drv2pass|DRIVER|Efren Reyes|efren@buildright.ph|09881234567|Driver Quarters|true|15/04/2026 12:53:50|15/04/2026 12:53:50
+21|priya|123456|CUSTOMER|Lakshmi priya|priya@gmail.com|09123456789|Thoothukudi|true|15/04/2026 14:21:55|15/04/2026 14:21:55
